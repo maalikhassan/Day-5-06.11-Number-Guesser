@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guesser</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scene">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <main class="card">
+            <header class="card-head">
+                <h1 class="title">Number Guesser</h1>
+                <p class="subtitle">Pick a number — can you beat the odds?</p>
+            </header>
+
+            <section class="play">
+                <div class="input-row">
+                    <input type="number" id="txtGuess" min="1" max="10" placeholder="Enter 1 - 10" />
+                    <button type="button" id="btnGuess" class="btn-guess" onclick="guessCheck()">Guess</button>
+                </div>
+                <div class="hint">Tip:click Guess after guessing</div>
+            </section>
+
+            <footer class="card-foot">
+                <div class="chip">Range: <strong>1–10</strong></div>
+                <div class="chip muted">Have fun ✨</div>
+            </footer>
+        </main>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.js"></script>
+</body>
+</html>
